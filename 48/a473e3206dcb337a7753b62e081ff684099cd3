@@ -1,0 +1,19 @@
+examples/open_deep_research/visual_vs_text_browser.ipynb
+  s_86d24eaeebcb12::t_75d74b3a3bbdab 237
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "48a473e3206dcb337a7753b62e081ff684099cd3",
+  "prompts": {},
+  "sessions": {
+    "s_86d24eaeebcb12": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a005bc-1d17-73c3-b1f5-38259988bc61",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "MagMueller <mamagnus00@gmail.com>"
+    }
+  }
+}
